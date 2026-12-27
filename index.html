@@ -328,16 +328,30 @@ footer{padding:16px 0;font-size:.85rem;line-height:1.4}footer .sig{font-size:1.3
 <section id="contact" class="contact"><div class="wrap">
 <p class="eye">Contact</p><h2>Let’s Work Together</h2><p class="lead">Tell me about your brand’s social media needs, the role or project you have in mind, or what you’re working towards. I’d love to hear how we can collaborate.</p>
 <!-- EDIT EMAIL / LINKS -->
-<p>Email: <a class="link" href="mailto:workwithfatiah@gmail.com">workwithfatiah@gmail.com</a></p>
-<div class="actions"><button class="btn" id="copy">Copy Email</button>
-<a class="btn ghost" href="https://drive.google.com/file/d/1XeGYAz0u7VH9FPpbd6X8tTWVIK3kjSBE/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View my CV</a>
-<a class="btn ghost" href="https://www.linkedin.com/in/fatiah-olaniyan-a92482273/" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
-<p role="status" id="status"></p>
-</div></section>
+<div style="display:inline-flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;border:1.5px solid #631D33;border-radius:999px;background:#FFFCFA;padding:8px 10px 8px 24px;margin:20px auto 16px;max-width:100%;">
+      <a href="mailto:workwithfatiah@gmail.com" style="color:#1F1A1C;font-weight:700;text-decoration:none;font-size:1rem;">workwithfatiah@gmail.com</a>
+      <button type="button" id="copy" onclick="navigator.clipboard.writeText('workwithfatiah@gmail.com');this.textContent='Copied!';setTimeout(()=>this.textContent='Copy Email',2000);" style="background:#631D33;color:#F7F1EA;border:none;border-radius:999px;padding:12px 24px;font-weight:600;cursor:pointer;">Copy Email</button>
+    </div>
+    <div class="actions" style="margin-top:8px;">
+      <a class="btn ghost" href="https://drive.google.com/file/d/1XeGYAz0u7VH9FPpbd6X8tTWVIK3kjSBE/view?usp=drivesdk" target="_blank" rel="noopener noreferrer">View my CV</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/fatiah-olaniyan-a92482273/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+    </div>
+    <p role="status" id="status"></p>
+  </div></section>
 </main>
 
-<footer><p class="sig">Fatiah Olaniyan</p><p>Social Media Manager &amp; Creative Strategist</p><p>© 2026 Fatiah Olaniyan</p>
-<!-- EDIT LINKEDIN --><a class="link" href="https://www.linkedin.com/in/fatiah-olaniyan-a92482273/" target="_blank" rel="noopener noreferrer">LinkedIn</a></footer>
+<footer style="padding:40px 24px 32px;text-align:left;">
+  <div style="max-width:1060px;margin:0 auto;">
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-bottom:24px;border-bottom:1px solid rgba(247,241,234,0.25);">
+      <span class="sig" style="margin:0;">Fatiah Olaniyan</span>
+      <span style="font-size:0.95rem;opacity:0.92;">Social Media Manager &amp; Creative Strategist</span>
+    </div>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding-top:20px;font-size:0.88rem;opacity:0.85;">
+      <span>© 2026 Fatiah Olaniyan</span>
+      <a href="https://www.linkedin.com/in/fatiah-olaniyan-a92482273/" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline;">LinkedIn</a>
+    </div>
+  </div>
+</footer>
 <a class="btn" id="top" href="#home" aria-label="Back to top" hidden>↑</a>
 <dialog id="box" aria-labelledby="cap"><div class="mh"><h3 id="cap"></h3><button class="btn" data-close>Close ✕</button></div><div id="view"></div></dialog>
 
